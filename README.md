@@ -76,3 +76,7 @@ The objective was to identify:
 
 \- Analytical Thinking
 
+
+
+## Dashboard Preview
+![Dashboard](dashboard.png)
